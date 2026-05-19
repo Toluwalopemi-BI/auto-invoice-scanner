@@ -1,0 +1,41 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: invoice
+      POSTGRES_PASSWORD: invoice_secret
+      POSTGRES_DB: invoice_scanner
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U invoice"]
+      interval: 5s
+      retries: 5
+
+  scanner:
+    build: .
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://invoice:invoice_secret@db:5432/invoice_scanner
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./data:/app/data
+      - ./samples:/app/samples
+    command: ["watch"]
+
+  migrate:
+    build: .
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://invoice:invoice_secret@db:5432/invoice_scanner
+    depends_on:
+      db:
+        condition: service_healthy
+    entrypoint: ["alembic", "upgrade", "head"]
+
+volumes:
+  pgdata:

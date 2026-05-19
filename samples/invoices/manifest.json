@@ -1,0 +1,142 @@
+[
+  {
+    "file": "invoice_01_INV-2025000.pdf",
+    "expected": {
+      "invoice_number": "INV-2025000",
+      "invoice_date": "2025-01-13",
+      "vendor_name": "Apex Technology Solutions",
+      "customer_name": "Acme Corporation",
+      "total_amount": 860.49,
+      "subtotal": 807.97,
+      "tax_amount": 52.52,
+      "line_item_count": 4,
+      "currency": "USD"
+    }
+  },
+  {
+    "file": "invoice_02_INV-2025137.pdf",
+    "expected": {
+      "invoice_number": "INV-2025137",
+      "invoice_date": "2025-02-14",
+      "vendor_name": "Summit Office Supplies Inc.",
+      "customer_name": "Horizon Enterprises",
+      "total_amount": 1326.8,
+      "subtotal": 1326.8,
+      "tax_amount": 0.0,
+      "line_item_count": 4,
+      "currency": "USD"
+    }
+  },
+  {
+    "file": "invoice_03_INV-2025274.pdf",
+    "expected": {
+      "invoice_number": "INV-2025274",
+      "invoice_date": "2025-09-16",
+      "vendor_name": "Pacific Northwest Consulting",
+      "customer_name": "Global Dynamics Ltd",
+      "total_amount": 12430.0,
+      "subtotal": 11300.0,
+      "tax_amount": 1130.0,
+      "line_item_count": 3,
+      "currency": "USD"
+    }
+  },
+  {
+    "file": "invoice_04_INV-2025411.pdf",
+    "expected": {
+      "invoice_number": "INV-2025411",
+      "invoice_date": "2025-04-23",
+      "vendor_name": "Greenfield Logistics Corp",
+      "customer_name": "Vertex Solutions Group",
+      "total_amount": 3465.0,
+      "subtotal": 3150.0,
+      "tax_amount": 315.0,
+      "line_item_count": 4,
+      "currency": "USD"
+    }
+  },
+  {
+    "file": "invoice_05_INV-2025548.png",
+    "expected": {
+      "invoice_number": "INV-2025548",
+      "invoice_date": "2025-12-24",
+      "vendor_name": "Atlas Digital Marketing",
+      "customer_name": "Global Dynamics Ltd",
+      "total_amount": 4728.92,
+      "subtotal": 4399.0,
+      "tax_amount": 329.92,
+      "line_item_count": 4,
+      "currency": "USD"
+    }
+  },
+  {
+    "file": "invoice_06_INV-2025685.png",
+    "expected": {
+      "invoice_number": "INV-2025685",
+      "invoice_date": "2025-02-22",
+      "vendor_name": "Redwood Construction Materials",
+      "customer_name": "Pinnacle Industries",
+      "total_amount": 2368.78,
+      "subtotal": 2188.25,
+      "tax_amount": 180.53,
+      "line_item_count": 4,
+      "currency": "USD"
+    }
+  },
+  {
+    "file": "invoice_07_INV-2025822.png",
+    "expected": {
+      "invoice_number": "INV-2025822",
+      "invoice_date": "2025-05-16",
+      "vendor_name": "Blue Harbor Marine Services",
+      "customer_name": "Horizon Enterprises",
+      "total_amount": 5358.27,
+      "subtotal": 4949.9,
+      "tax_amount": 408.37,
+      "line_item_count": 3,
+      "currency": "USD"
+    }
+  },
+  {
+    "file": "invoice_08_INV-2025959.jpg",
+    "expected": {
+      "invoice_number": "INV-2025959",
+      "invoice_date": "2025-05-31",
+      "vendor_name": "Stellar Cloud Hosting",
+      "customer_name": "Horizon Enterprises",
+      "total_amount": 1864.5,
+      "subtotal": 1695.0,
+      "tax_amount": 169.5,
+      "line_item_count": 4,
+      "currency": "USD"
+    }
+  },
+  {
+    "file": "invoice_09_INV-2026096.jpg",
+    "expected": {
+      "invoice_number": "INV-2026096",
+      "invoice_date": "2025-12-05",
+      "vendor_name": "Continental Legal Associates",
+      "customer_name": "Acme Corporation",
+      "total_amount": 16501.25,
+      "subtotal": 15350.0,
+      "tax_amount": 1151.25,
+      "line_item_count": 3,
+      "currency": "USD"
+    }
+  },
+  {
+    "file": "invoice_10_INV-2026233.jpg",
+    "expected": {
+      "invoice_number": "INV-2026233",
+      "invoice_date": "2025-05-23",
+      "vendor_name": "Prairie Agricultural Co-op",
+      "customer_name": "Vertex Solutions Group",
+      "total_amount": 2230.41,
+      "subtotal": 2074.8,
+      "tax_amount": 155.61,
+      "line_item_count": 4,
+      "currency": "USD"
+    }
+  }
+]
